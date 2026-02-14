@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer Circle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,10 C30,10 10,30 10,54 C10,78 30,98 54,98 C78,98 98,78 98,54 C98,30 78,10 54,10 Z M54,88 C35,88 20,73 20,54 C20,35 35,20 54,20 C73,20 88,35 88,54 C88,73 73,88 54,88 Z" />
+    
+    <!-- Document Shape -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,32 L60,32 L72,44 L72,72 C72,74.2 70.2,76 68,76 L36,76 C33.8,76 32,74.2 32,72 L32,36 C32,33.8 33.8,32 36,32 Z" />
+    
+    <!-- Document Fold -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M60,32 L60,44 L72,44 Z" />
+    
+    <!-- Checkmark -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M46,58 L52,64 L64,50" 
+        android:strokeColor="#4CAF50"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    
+    <!-- Lines on Document -->
+    <path
+        android:fillColor="#BDBDBD"
+        android:pathData="M40,52 L56,52 L56,54 L40,54 Z" />
+    
+    <path
+        android:fillColor="#BDBDBD"
+        android:pathData="M40,60 L64,60 L64,62 L40,62 Z" />
+    
+    <path
+        android:fillColor="#BDBDBD"
+        android:pathData="M40,68 L56,68 L56,70 L40,70 Z" />
+    
+</vector>

@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">CV Analyzer</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_upload">Upload CV</string>
+    <string name="nav_results">Results</string>
+    <string name="nav_interview">Interview</string>
+    <string name="nav_profile">Profile</string>
+    <string name="sign_out">Sign Out</string>
+
+    <!-- Common Actions -->
+    <string name="action_continue">Continue</string>
+    <string name="action_back">Back</string>
+    <string name="action_upload">Upload</string>
+    <string name="action_analyze">Analyze</string>
+    <string name="action_calculate">Calculate</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_done">Done</string>
+    <string name="action_close">Close</string>
+
+    <!-- Auth -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to your account to continue</string>
+    <string name="register_title">Create Account</string>
+    <string name="register_subtitle">Sign up to start analyzing your CV</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_name">Full Name</string>
+    <string name="hint_confirm_password">Confirm Password</string>
+    <string name="btn_login">Sign In</string>
+    <string name="btn_register">Create Account</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="no_account">Don\'t have an account? Sign up</string>
+    <string name="have_account">Already have an account? Sign in</string>
+    <string name="login_success">Login successful!</string>
+    <string name="register_success">Account created successfully!</string>
+
+    <!-- Validation Errors -->
+    <string name="error_invalid_email">Please enter a valid email address</string>
+    <string name="error_invalid_password">Password must be at least 6 characters</string>
+    <string name="error_invalid_name">Please enter your full name</string>
+    <string name="error_password_mismatch">Passwords do not match</string>
+    <string name="feature_unavailable">This feature is currently unavailable</string>
+
+    <!-- Home Screen -->
+    <string name="home_title">Welcome to CV Analyzer</string>
+    <string name="home_subtitle">Your AI-powered assistant for CV analysis and job compatibility evaluation. Follow these simple steps to get started.</string>
+    <string name="step_start">Start</string>
+    <string name="step_upload">Upload</string>
+    <string name="step_verify">Verify</string>
+    <string name="step_analyze">Analyze</string>
+    <string name="step_results">Results</string>
+
+    <!-- Step Cards -->
+    <string name="step1_title">Upload Your CV</string>
+    <string name="step1_description">Upload your resume in PDF or DOCX format. Our AI will extract and analyze your information.</string>
+    <string name="step2_title">Verify Extracted Info</string>
+    <string name="step2_description">Review the extracted data from your CV. Confirm or edit to ensure accuracy before analysis.</string>
+    <string name="step3_title">Choose Target Job</string>
+    <string name="step3_description">Select the job position you want to apply for. We\'ll match your profile against the requirements.</string>
+    <string name="step4_title">Calculate Compatibility</string>
+    <string name="step4_description">Our AI analyzes your CV against job requirements to calculate your compatibility score.</string>
+    <string name="step5_title">Prepare for Interview</string>
+    <string name="step5_description">Get AI-generated interview questions tailored to your profile and target job position.</string>
+
+    <!-- CTA -->
+    <string name="cta_start">Start Now - Upload Your CV</string>
+    <string name="cta_subtitle">Free analysis • Takes less than 2 minutes • No credit card required</string>
+
+    <!-- Feature Cards -->
+    <string name="feature_ats_title">ATS Compatible</string>
+    <string name="feature_ats_description">Our analysis follows ATS (Applicant Tracking System) standards to ensure your CV passes automated screening.</string>
+    <string name="feature_ai_title">AI-Powered Analysis</string>
+    <string name="feature_ai_description">Advanced algorithms analyze your skills, experience, and industry fit for accurate compatibility scoring.</string>
+    <string name="feature_insights_title">Actionable Insights</string>
+    <string name="feature_insights_description">Get specific recommendations to improve your CV and increase your chances of landing interviews.</string>
+
+    <!-- Upload Screen -->
+    <string name="upload_title">Upload Your CV</string>
+    <string name="upload_subtitle">Upload your resume and let our AI extract your professional information for analysis.</string>
+    <string name="upload_drag_drop">Drag \&amp; drop your CV here</string>
+    <string name="upload_or">or</string>
+    <string name="upload_browse">click to browse</string>
+    <string name="upload_from_computer">from your device</string>
+    <string name="upload_formats">Supported formats: PDF, DOC, DOCX (Max 10MB)</string>
+    <string name="upload_what_next">What happens next?</string>
+    <string name="upload_next_description">Our AI will extract your skills, experience, and education from your CV. You\'ll have a chance to review and correct any information before proceeding.</string>
+    <string name="upload_security">Your CV is processed securely and never shared with third parties.</string>
+    <string name="upload_analyzing">Analyzing your CV…</string>
+    <string name="upload_analyzing_subtitle">This may take a few moments</string>
+
+    <!-- Verify Screen -->
+    <string name="verify_title">Verify Your Information</string>
+    <string name="verify_subtitle">Please review the information extracted from your CV and make any necessary corrections.</string>
+    <string name="personal_info">Personal Information</string>
+    <string name="extracted_by_ai">Extracted by AI</string>
+    <string name="hint_full_name">Full Name</string>
+    <string name="hint_phone">Phone</string>
+    <string name="hint_location">Location</string>
+    <string name="skills">Skills</string>
+    <string name="add_skill">Add Skill</string>
+    <string name="work_experience">Work Experience</string>
+    <string name="education">Education</string>
+    <string name="select_target_job">Select Target Job</string>
+    <string name="target_job_description">Choose the job position you want to apply for. We\'ll analyze your CV compatibility against this role.</string>
+    <string name="job_position">Job Position</string>
+    <string name="select_job_hint">-- Select a job position --</string>
+    <string name="job_requirements">Job Requirements</string>
+    <string name="continue_to_analysis">Continue to Analysis</string>
+
+    <!-- Calculate Screen -->
+    <string name="calculate_title">Ready to Analyze</string>
+    <string name="calculate_subtitle">Review your information below and calculate your job compatibility score.</string>
+    <string name="analysis_summary">Analysis Summary</string>
+    <string name="your_profile">YOUR PROFILE</string>
+    <string name="target_job_label">TARGET JOB</string>
+    <string name="full_time_position">Full-time position</string>
+    <string name="what_well_analyze">What We\'ll Analyze</string>
+    <string name="skills_match">Skills Match</string>
+    <string name="skills_match_desc">Compare your skills with job requirements</string>
+    <string name="experience_level">Experience Level</string>
+    <string name="experience_level_desc">Evaluate years and relevance of experience</string>
+    <string name="industry_fit">Industry Fit</string>
+    <string name="industry_fit_desc">Assess alignment with industry standards</string>
+    <string name="seniority_level">Seniority Level</string>
+    <string name="seniority_level_desc">Match your level with position requirements</string>
+    <string name="calculate_compatibility">Calculate Your Compatibility</string>
+    <string name="calculate_description">Our AI will analyze your CV against the job requirements and provide a detailed compatibility score with actionable insights.</string>
+    <string name="btn_calculate">Calculate Compatibility Probability</string>
+    <string name="calculate_time">Takes about 10-15 seconds</string>
+    <string name="analyzing_skills">Analyzing skills…</string>
+    <string name="analyzing_comparison">Comparing skills, experience, and requirements</string>
+    <string name="view_results">View Results</string>
+
+    <!-- Stats -->
+    <string name="skills_count_label">Skills</string>
+    <string name="years_exp_label">Years\nExp.</string>
+    <string name="positions_label">Positions</string>
+
+    <!-- Results Screen -->
+    <string name="results_title">Analysis Complete</string>
+    <string name="results_subtitle">Here\'s how your CV matches the %1$s position.</string>
+    <string name="ats_score_label">ATS Compatibility Score</string>
+    <string name="good_match">Good Match</string>
+    <string name="excellent_match">Excellent Match</string>
+    <string name="needs_improvement">Needs Improvement</string>
+    <string name="match_description">Your CV has a strong alignment with this position.</string>
+    <string name="score_breakdown">Score Breakdown</string>
+    <string name="skills_match_label">Skills Match</string>
+    <string name="experience_label">Experience</string>
+    <string name="industry_fit_label">Industry Fit</string>
+    <string name="seniority_label">Seniority</string>
+    <string name="missing_keywords">Missing Keywords</string>
+    <string name="missing_keywords_desc">These keywords appear in the job description but are missing from your CV:</string>
+    <string name="keywords_tip">Adding these keywords could increase your score by 10-15%</string>
+    <string name="suggested_improvements">Suggested Improvements</string>
+    <string name="recommended_jobs">Recommended Jobs for You</string>
+    <string name="recommended_jobs_desc">Based on your profile, you might also be a good fit for these positions:</string>
+    <string name="match_percentage">%1$d%% Match</string>
+    <string name="prepare_interview">Prepare for Your Interview</string>
+    <string name="interview_desc">Get AI-generated interview questions tailored to your profile and the %1$s position.</string>
+    <string name="generate_questions">Generate AI Interview Questions</string>
+    <string name="back_to_analysis">Back to Analysis</string>
+    <string name="analyze_another">Analyze Another CV</string>
+
+    <!-- Interview Screen -->
+    <string name="interview_prep">AI-Powered Interview Prep</string>
+    <string name="interview_questions_title">Interview Questions</string>
+    <string name="interview_questions_subtitle">Practice with AI-generated questions tailored to your profile and the %1$s position.</string>
+    <string name="how_to_use">How to use these questions</string>
+    <string name="how_to_use_desc">Click on any question to reveal a suggested answer. Use these as a starting point to prepare your own responses based on your experience.</string>
+    <string name="tab_all">All Questions</string>
+    <string name="tab_technical">Technical</string>
+    <string name="tab_behavioral">Behavioral</string>
+    <string name="category_experience">Experience</string>
+    <string name="suggested_answer">Suggested Answer:</string>
+    <string name="answer_tip">Tip:</string>
+    <string name="ask_ai_question">Ask AI your own question</string>
+    <string name="ask_ai_hint">E.g., What should I ask about company culture?</string>
+    <string name="btn_ask_ai">Ask AI</string>
+    <string name="ai_response">AI Response</string>
+    <string name="ai_thinking">Thinking…</string>
+    <string name="back_to_results">Back to Results</string>
+    <string name="go_home">Go to Home</string>
+    <string name="interview_subtitle_default">Practice with AI-generated questions tailored to your target job position.</string>
+    <string name="ask_ai_button">🤖 Ask AI About This Question</string>
+
+    <!-- Sample Interview Questions -->
+    <string name="q1">Can you explain the difference between React\'s useState and useEffect hooks?</string>
+    <string name="q2">Describe a challenging project you worked on. What was your role and how did you overcome obstacles?</string>
+    <string name="q3">How do you handle state management in large React applications?</string>
+    <string name="q4">What is your experience with performance optimization in React?</string>
+    <string name="q5">How do you stay updated with the latest frontend technologies and best practices?</string>
+    <string name="q6">Tell me about a time you had to debug a complex issue. What was your approach?</string>
+
+    <!-- Sample Answers -->
+    <string name="a1">useState is a hook that allows you to add React state to function components. It returns a pair: the current state value and a function that lets you update it.\n\nuseEffect is a hook that lets you perform side effects in function components. It serves the same purpose as componentDidMount, componentDidUpdate, and componentWillUnmount in React classes, combined into a single API.</string>
+    <string name="a1_tip">Mention specific examples from your projects where you\'ve used both hooks effectively.</string>
+
+    <!-- Sample Improvements -->
+    <string name="improvement1">Add specific metrics to your experience (e.g., "Increased performance by 40%")</string>
+    <string name="improvement2">Include TypeScript experience - mentioned in 85% of Frontend Developer jobs</string>
+    <string name="improvement3">Add a link to your GitHub portfolio or personal projects</string>
+    <string name="improvement4">Mention testing frameworks you\'re familiar with (Jest, Cypress, etc.)</string>
+
+    <!-- Missing Strings -->
+    <string name="logout_success">Logged out successfully</string>
+    <string name="error_reading_pdf">Error reading PDF file</string>
+    <string name="error_no_pdf_selected">No PDF selected</string>
+    <string name="cv_saved_success">CV saved successfully</string>
+
+    <!-- Missing Profile Strings -->
+    <string name="profile_image">Profile Image</string>
+    <string name="settings">Settings</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="arrow">></string>
+    <string name="change_password">Change Password</string>
+    <string name="notifications">Notifications</string>
+    <string name="logout">Log Out</string>
+    <string name="app_version">Version 1.0.0</string>
+
+    <!-- Bottom Nav Strings -->
+    <string name="home">Home</string>
+    <string name="upload">Upload</string>
+    <string name="results">Results</string>
+    <string name="profile">Profile</string>
+</resources>

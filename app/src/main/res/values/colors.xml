@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ============================================
+         CV Analyzer - Color System
+         Design System: 60-30-10 Color Rule
+         ============================================ -->
+
+    <!-- Primary Colors - 60% Dominant (Neutral/Background) -->
+    <color name="bg_primary">#FFFFFF</color>
+    <color name="bg_secondary">#F8FAFC</color>
+    <color name="bg_tertiary">#F1F5F9</color>
+    <color name="text_primary">#1E293B</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_muted">#94A3B8</color>
+
+    <!-- Secondary Colors - 30% Supporting -->
+    <color name="surface">#FFFFFF</color>
+    <color name="border">#E2E8F0</color>
+    <color name="border_light">#F1F5F9</color>
+
+    <!-- Accent Color - 10% Highlight (Primary Action) -->
+    <color name="accent">#3B82F6</color>
+    <color name="accent_hover">#2563EB</color>
+    <color name="accent_light">#DBEAFE</color>
+    <color name="accent_dark">#1D4ED8</color>
+
+    <!-- Semantic Colors -->
+    <color name="success">#10B981</color>
+    <color name="success_light">#D1FAE5</color>
+    <color name="warning">#F59E0B</color>
+    <color name="warning_light">#FEF3C7</color>
+    <color name="error">#EF4444</color>
+    <color name="error_light">#FEE2E2</color>
+    <color name="info">#06B6D4</color>
+
+    <!-- Progress Bar Colors -->
+    <color name="progress_track">#F1F5F9</color>
+    <color name="progress_green">#10B981</color>
+    <color name="progress_blue">#3B82F6</color>
+    <color name="progress_orange">#F59E0B</color>
+
+    <!-- Legacy support -->
+    <color name="purple_200">#3B82F6</color>
+    <color name="purple_500">#3B82F6</color>
+    <color name="purple_700">#1D4ED8</color>
+    <color name="teal_200">#10B981</color>
+    <color name="teal_700">#059669</color>
+    <color name="black">#1E293B</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Compatibility Aliases for Existing Fragments -->
+    <color name="primary_color">@color/accent</color>
+    <color name="primary_dark">@color/accent_dark</color>
+    <color name="accent_color">@color/accent</color>
+    <color name="background">@color/bg_primary</color>
+    <color name="error_color">@color/error</color>
+    <color name="success_color">@color/success</color>
+    <color name="text_hint">@color/text_muted</color>
+    
+    <color name="bottom_nav_selected">@color/accent</color>
+    <color name="bottom_nav_unselected">@color/text_secondary</color>
+</resources>

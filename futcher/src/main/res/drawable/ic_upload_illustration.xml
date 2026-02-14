@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#EEF2FF"
+        android:pathData="M100,100m-80,0a80,80 0,1 1,160 0a80,80 0,1 1,-160 0" />
+    
+    <!-- Document -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M70,60 L110,60 L130,80 L130,140 L70,140 Z"
+        android:strokeColor="#6366F1"
+        android:strokeWidth="3" />
+    
+    <!-- Document Fold -->
+    <path
+        android:fillColor="#EEF2FF"
+        android:pathData="M110,60 L110,80 L130,80 Z"
+        android:strokeColor="#6366F1"
+        android:strokeWidth="2" />
+    
+    <!-- Document Lines -->
+    <path
+        android:fillColor="#CBD5E1"
+        android:pathData="M80,100 L120,100 L120,105 L80,105 Z" />
+    
+    <path
+        android:fillColor="#CBD5E1"
+        android:pathData="M80,115 L120,115 L120,120 L80,120 Z" />
+    
+    <path
+        android:fillColor="#CBD5E1"
+        android:pathData="M80,130 L100,130 L100,135 L80,135 Z" />
+    
+    <!-- Upload Arrow -->
+    <path
+        android:fillColor="#6366F1"
+        android:pathData="M100,150 L100,95"
+        android:strokeColor="#6366F1"
+        android:strokeWidth="6"
+        android:strokeLineCap="round" />
+    
+    <path
+        android:fillColor="#6366F1"
+        android:pathData="M85,110 L100,95 L115,110"
+        android:strokeColor="#6366F1"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    
+    <!-- Cloud -->
+    <path
+        android:fillColor="#818CF8"
+        android:pathData="M140,50 C130,50 122,56 120,65 C115,65 110,70 110,77 C110,84 115,89 122,89 L158,89 C165,89 170,84 170,77 C170,70 165,65 158,65 C158,56 150,50 140,50 Z" />
+    
+</vector>
